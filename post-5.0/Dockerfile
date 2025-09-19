@@ -1,4 +1,4 @@
-FROM debian:10.1
+FROM debian:11-slim
 ARG branch
 ARG mongoshell_package
 ARG version
